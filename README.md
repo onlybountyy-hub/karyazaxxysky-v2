@@ -1,1 +1,0 @@
-# karyazaxxysky-v2

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Novel zaxxysky</title>
+<meta name="description" content="Semua novel zaxxysky: Wattpad, KaryaKarsa, GoodNovel, NovelToon, Fizzo. Update 3 bab per hari jam 13:00 WIB.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;background:linear-gradient(160deg,#1a1025,#2b1538 55%,#3d1a2e);color:#f5ead9;min-height:100vh;padding:env(safe-area-inset-top) 16px calc(32px + env(safe-area-inset-bottom))}
+header{text-align:center;padding:36px 0 8px}
+h1{font-size:clamp(28px,7vw,44px);letter-spacing:.04em;color:#e8c476}
+.sub{opacity:.85;margin-top:6px;font-style:italic}
+.grid{max-width:980px;margin:24px auto;display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.card{display:flex;gap:16px;background:rgba(255,255,255,.06);border:1px solid rgba(232,196,118,.35);border-radius:16px;padding:14px;text-decoration:none;color:inherit;transition:transform .25s ease,border-color .25s ease;animation:rise .6s ease both}
+.card:hover{transform:translateY(-3px);border-color:#e8c476}
+.card img{width:96px;aspect-ratio:2/3;object-fit:cover;border-radius:10px;flex:none}
+.card h2{font-size:19px;line-height:1.25;color:#f0d9a8}
+.plat{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin:4px 0}
+.badge{display:inline-block;margin-top:8px;font-size:13px;background:rgba(232,196,118,.16);border:1px solid rgba(232,196,118,.45);padding:3px 10px;border-radius:999px}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.card{animation:none;transition:none}}
+footer{text-align:center;opacity:.7;font-size:13px;padding:12px 0 4px}
+footer a{color:#e8c476}
+</style>
+</head>
+<body>
+<header><h1>Novel zaxxysky</h1><p class="sub">Update 3 bab setiap hari · 13:00 WIB</p></header>
+<main class="grid" id="grid"><p style="text-align:center">Memuat…</p></main>
+<footer id="foot"></footer>
+<script>
+fetch('data/novels.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  const g=document.getElementById('grid');g.innerHTML='';
+  d.novels.forEach((n,i)=>{
+    const a=document.createElement(n.url?'a':'div');a.className='card';
+    if(n.url){a.href=n.url;a.target='_blank';a.rel='noopener';}
+    a.style.animationDelay=(i*0.07)+'s';
+    a.innerHTML='<img src="'+n.cover+'" alt="Cover '+n.title+'" loading="lazy"><div><h2>'+n.title+'</h2><p class="plat">'+n.platform+'</p><span class="badge">'+n.badge+'</span></div>';
+    g.appendChild(a);
+  });
+  document.getElementById('foot').innerHTML='Profil: '+d.profiles.map(p=>'<a href="'+p.url+'" target="_blank" rel="noopener">'+p.platform+'</a>').join(' · ');
+}).catch(()=>{document.getElementById('grid').innerHTML='<p style="text-align:center">Data novel gagal dimuat, coba refresh.</p>';});
+</script>
+</body>
+</html>

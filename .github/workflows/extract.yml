@@ -1,0 +1,34 @@
+name: Extract site zip
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract zip into repository root
+        run: |
+          set -eu
+          unzip -l karyazaxxysky-v2.zip
+          mkdir -p /tmp/extracted
+          unzip -o karyazaxxysky-v2.zip -d /tmp/extracted
+          rm -rf /tmp/extracted/__MACOSX
+          SRC=/tmp/extracted
+          if [ ! -f "$SRC/index.html" ]; then
+            FOUND=$(find /tmp/extracted -name index.html -print | head -n 1)
+            SRC=$(dirname "$FOUND")
+          fi
+          echo "Source directory: $SRC"
+          find "$SRC" -type f | sort
+          if [ -f "$SRC/.github/workflows/auto-update.yml" ]; then
+            cp "$SRC/.github/workflows/auto-update.yml" ./AUTO_UPDATE_YML.txt
+          fi
+          rsync -a --exclude '.github/workflows/' --exclude '__MACOSX/' "$SRC"/ ./
+          rm -f karyazaxxysky-v2.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Extract karyazaxxysky-v2 site files"
+          git push

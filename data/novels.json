@@ -1,1 +1,88 @@
-{"note":"Sumber tunggal daftar novel publik. Pipeline novel memperbarui file ini tiap rilis 13:00 WIB; GitHub Action terjadwal juga menyegarkan bab terbaru dari halaman publik.","novels":[{"badge":"Gratis sampai tamat · Bab 1-10","cover":"covers/kapten.jpg","free":true,"id":"kapten-terakhir-koridor-b","latest_chapter":10,"platform":"Wattpad","title":"Kapten Terakhir di Koridor B","url":"https://www.wattpad.com/story/421394958-kapten-terakhir-di-koridor-b"},{"badge":"Gratis sampai tamat · Bab 1-11","cover":"covers/rivalmu.jpg","free":true,"id":"jangan-jatuh-cinta-pada-rivalmu","latest_chapter":11,"platform":"Wattpad","title":"Jangan Jatuh Cinta pada Rivalmu","url":"https://www.wattpad.com/story/421306873-jangan-jatuh-cinta-pada-rivalmu"},{"badge":"Bab 1-5 gratis di Wattpad · lanjutan berbayar Bab 1-21","cover":"covers/resep.jpg","free":false,"id":"resep-yang-tak-boleh-dijual","latest_chapter":21,"platform":"KaryaKarsa","teaser_url":"https://www.wattpad.com/story/421348084-resep-yang-tak-boleh-dijual","title":"Resep yang Tak Boleh Dijual","url":"https://karyakarsa.com/zaxxysky/series/resep-yang-tak-boleh-dijual"},{"badge":"Update 3 bab/hari","cover":"covers/goodnovel.jpg","free":false,"id":"di-hari-pertunanganku","latest_chapter":5,"platform":"GoodNovel","title":"Di Hari Pertunanganku, Aku Terlahir Kembali","url":"https://www.goodnovel.com/book/Di-Hari-Pertunanganku-Aku-Terlahir-Kembali_31002023161"},{"badge":"Segera hadir","cover":"covers/noveltoon.jpg","free":false,"id":"sticky-note-untuk-bos-dingin","latest_chapter":15,"platform":"NovelToon","title":"Sticky Note untuk Bos Dingin","url":""},{"badge":"Update 3 bab/hari","cover":"covers/fizzo1.jpg","free":true,"id":"diremehkan-mertua","latest_chapter":2,"platform":"Fizzo","title":"Diremehkan Mertua, Ternyata Menantunya Auditor","url":"https://www.fizzo.org/page/share/?bid=7718186061154749493"},{"badge":"Update 3 bab/hari","cover":"covers/fizzo2.jpg","free":true,"id":"dilarang-jatuh-cinta-suami-kontrakku","latest_chapter":3,"platform":"Fizzo","title":"Dilarang Jatuh Cinta pada Suami Kontrakku, Sang Pewaris Rahasia","url":"https://www.fizzo.org/page/share/?bid=7718669753958534197"}],"pen_name":"zaxxysky","profiles":[{"platform":"Wattpad","url":"https://www.wattpad.com/user/zaxxysly"},{"platform":"KaryaKarsa","url":"https://karyakarsa.com/zaxxysky"}],"updated_at":"2026-12-15T06:45:00+07:00"}
+{
+  "note": "Sumber tunggal daftar novel publik. Pipeline novel memperbarui file ini tiap rilis 13:00 WIB; GitHub Action terjadwal juga menyegarkan bab terbaru dari halaman publik.",
+  "novels": [
+    {
+      "badge": "Gratis sampai tamat · Bab 1-13",
+      "cover": "covers/kapten.jpg",
+      "free": true,
+      "id": "kapten-terakhir-koridor-b",
+      "latest_chapter": 13,
+      "platform": "Wattpad",
+      "title": "Kapten Terakhir di Koridor B",
+      "url": "https://www.wattpad.com/story/421394958-kapten-terakhir-di-koridor-b"
+    },
+    {
+      "badge": "Gratis sampai tamat · Bab 1-14",
+      "cover": "covers/rivalmu.jpg",
+      "free": true,
+      "id": "jangan-jatuh-cinta-pada-rivalmu",
+      "latest_chapter": 14,
+      "platform": "Wattpad",
+      "title": "Jangan Jatuh Cinta pada Rivalmu",
+      "url": "https://www.wattpad.com/story/421306873-jangan-jatuh-cinta-pada-rivalmu"
+    },
+    {
+      "badge": "Bab 1-5 gratis di Wattpad · lanjutan berbayar Bab 1-21",
+      "cover": "covers/resep.jpg",
+      "free": false,
+      "id": "resep-yang-tak-boleh-dijual",
+      "latest_chapter": 21,
+      "platform": "KaryaKarsa",
+      "teaser_url": "https://www.wattpad.com/story/421348084-resep-yang-tak-boleh-dijual",
+      "title": "Resep yang Tak Boleh Dijual",
+      "url": "https://karyakarsa.com/zaxxysky/series/resep-yang-tak-boleh-dijual"
+    },
+    {
+      "badge": "Update 3 bab/hari",
+      "cover": "covers/goodnovel.jpg",
+      "free": false,
+      "id": "di-hari-pertunanganku",
+      "latest_chapter": 5,
+      "platform": "GoodNovel",
+      "title": "Di Hari Pertunanganku, Aku Terlahir Kembali",
+      "url": "https://www.goodnovel.com/book/Di-Hari-Pertunanganku-Aku-Terlahir-Kembali_31002023161"
+    },
+    {
+      "badge": "Segera hadir",
+      "cover": "covers/noveltoon.jpg",
+      "free": false,
+      "id": "sticky-note-untuk-bos-dingin",
+      "latest_chapter": 15,
+      "platform": "NovelToon",
+      "title": "Sticky Note untuk Bos Dingin",
+      "url": ""
+    },
+    {
+      "badge": "Update 3 bab/hari",
+      "cover": "covers/fizzo1.jpg",
+      "free": true,
+      "id": "diremehkan-mertua",
+      "latest_chapter": 2,
+      "platform": "Fizzo",
+      "title": "Diremehkan Mertua, Ternyata Menantunya Auditor",
+      "url": "https://www.fizzo.org/page/share/?bid=7718186061154749493"
+    },
+    {
+      "badge": "Update 3 bab/hari",
+      "cover": "covers/fizzo2.jpg",
+      "free": true,
+      "id": "dilarang-jatuh-cinta-suami-kontrakku",
+      "latest_chapter": 3,
+      "platform": "Fizzo",
+      "title": "Dilarang Jatuh Cinta pada Suami Kontrakku, Sang Pewaris Rahasia",
+      "url": "https://www.fizzo.org/page/share/?bid=7718669753958534197"
+    }
+  ],
+  "pen_name": "zaxxysky",
+  "profiles": [
+    {
+      "platform": "Wattpad",
+      "url": "https://www.wattpad.com/user/zaxxysly"
+    },
+    {
+      "platform": "KaryaKarsa",
+      "url": "https://karyakarsa.com/zaxxysky"
+    }
+  ],
+  "updated_at": "2026-12-15T14:30:12.211489+07:00"
+}

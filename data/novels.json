@@ -12,11 +12,11 @@
       "url": "https://www.wattpad.com/story/421394958-kapten-terakhir-di-koridor-b"
     },
     {
-      "badge": "Gratis sampai tamat · Bab 1-17",
+      "badge": "Gratis sampai tamat · Bab 1-14",
       "cover": "covers/rivalmu.jpg",
       "free": true,
       "id": "jangan-jatuh-cinta-pada-rivalmu",
-      "latest_chapter": 17,
+      "latest_chapter": 14,
       "platform": "Wattpad",
       "title": "Jangan Jatuh Cinta pada Rivalmu",
       "url": "https://www.wattpad.com/story/421306873-jangan-jatuh-cinta-pada-rivalmu"
@@ -71,6 +71,36 @@
       "platform": "Fizzo",
       "title": "Dilarang Jatuh Cinta pada Suami Kontrakku, Sang Pewaris Rahasia",
       "url": "https://www.fizzo.org/page/share/?bid=7718669753958534197"
+    },
+    {
+      "badge": "Gratis sampai tamat · Bab 1-3 · Novel baru",
+      "cover": "covers/jangan-dekat-dekat-bryan.jpg",
+      "free": true,
+      "id": "jangan-dekat-dekat-bryan",
+      "latest_chapter": 3,
+      "platform": "Wattpad",
+      "title": "Jangan Dekat-Dekat, Bryan!",
+      "url": "https://www.wattpad.com/story/421491441-jangan-dekat-dekat-bryan"
+    },
+    {
+      "badge": "Novel baru · Bab 1-3 · Update 3 bab/hari",
+      "cover": "covers/menantu-tak-becus.jpg",
+      "free": false,
+      "id": "menantu-tak-becus",
+      "latest_chapter": 3,
+      "platform": "GoodNovel",
+      "title": "Katanya Aku Menantu Tak Becus, Padahal Rumah Ini Berdiri dari Keringatku, Bu",
+      "url": "https://www.goodnovel.com/book/Katanya-Aku-Menantu-Tak-Becus-Padahal-Rumah-Ini-Berdiri-dari-Keringatku-Bu_31002032331"
+    },
+    {
+      "badge": "Novel baru · Segera hadir",
+      "cover": "covers/suamiku-diam.jpg",
+      "free": false,
+      "id": "suamiku-diam-meja-makan",
+      "latest_chapter": 3,
+      "platform": "NovelToon",
+      "title": "Suamiku Diam Saat Ibunya Menghinaku di Meja Makan",
+      "url": ""
     }
   ],
   "pen_name": "zaxxysky",
@@ -84,5 +114,5 @@
       "url": "https://karyakarsa.com/zaxxysky"
     }
   ],
-  "updated_at": "2026-12-16T13:33:03.422359+07:00"
+  "updated_at": "2026-12-16T14:35:00+07:00"
 }

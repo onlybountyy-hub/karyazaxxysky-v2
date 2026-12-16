@@ -2,11 +2,11 @@
   "note": "Sumber tunggal daftar novel publik. Pipeline novel memperbarui file ini tiap rilis 13:00 WIB; GitHub Action terjadwal juga menyegarkan bab terbaru dari halaman publik.",
   "novels": [
     {
-      "badge": "Gratis sampai tamat · Bab 1-14",
+      "badge": "Gratis sampai tamat · Bab 1-16",
       "cover": "covers/kapten.jpg",
       "free": true,
       "id": "kapten-terakhir-koridor-b",
-      "latest_chapter": 14,
+      "latest_chapter": 16,
       "platform": "Wattpad",
       "title": "Kapten Terakhir di Koridor B",
       "url": "https://www.wattpad.com/story/421394958-kapten-terakhir-di-koridor-b"
@@ -84,5 +84,5 @@
       "url": "https://karyakarsa.com/zaxxysky"
     }
   ],
-  "updated_at": "2026-12-16T13:12:35.302068+07:00"
+  "updated_at": "2026-12-16T13:33:03.422359+07:00"
 }

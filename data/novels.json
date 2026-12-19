@@ -73,31 +73,31 @@
       "url": "https://www.fizzo.org/page/share/?bid=7718669753958534197"
     },
     {
-      "badge": "Gratis sampai tamat · Bab 1-9",
+      "badge": "Gratis sampai tamat · Bab 1-12",
       "cover": "covers/jangan-dekat-dekat-bryan.jpg",
       "free": true,
       "id": "jangan-dekat-dekat-bryan",
-      "latest_chapter": 9,
+      "latest_chapter": 12,
       "platform": "Wattpad",
       "title": "Jangan Dekat-Dekat, Bryan!",
       "url": "https://www.wattpad.com/story/421491441-jangan-dekat-dekat-bryan"
     },
     {
-      "badge": "Novel baru · Bab 1-6 · Update 3 bab/hari",
+      "badge": "Novel baru · Bab 1-12 · Update 3 bab/hari",
       "cover": "covers/menantu-tak-becus.jpg",
       "free": false,
       "id": "menantu-tak-becus",
-      "latest_chapter": 6,
+      "latest_chapter": 12,
       "platform": "GoodNovel",
       "title": "Katanya Aku Menantu Tak Becus, Padahal Rumah Ini Berdiri dari Keringatku, Bu",
       "url": "https://www.goodnovel.com/book/Katanya-Aku-Menantu-Tak-Becus-Padahal-Rumah-Ini-Berdiri-dari-Keringatku-Bu_31002032331"
     },
     {
-      "badge": "Novel baru · Bab 1-3 live · Bab 4-6 review",
+      "badge": "Novel baru · Bab 1-9 live · Bab 10-12 review",
       "cover": "covers/suamiku-diam.jpg",
       "free": false,
       "id": "suamiku-diam-meja-makan",
-      "latest_chapter": 6,
+      "latest_chapter": 12,
       "platform": "NovelToon",
       "title": "Suamiku Diam Saat Ibunya Menghinaku di Meja Makan",
       "url": ""
@@ -114,5 +114,5 @@
       "url": "https://karyakarsa.com/zaxxysky"
     }
   ],
-  "updated_at": "2026-12-19T13:16:01.187846+07:00"
+  "updated_at": "2026-12-19T14:00:00+07:00"
 }

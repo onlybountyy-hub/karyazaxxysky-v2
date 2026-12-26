@@ -2,21 +2,21 @@
   "note": "Sumber tunggal daftar novel publik. Pipeline novel memperbarui file ini tiap rilis 13:00 WIB; GitHub Action terjadwal juga menyegarkan bab terbaru dari halaman publik.",
   "novels": [
     {
-      "badge": "Gratis sampai tamat · Bab 1-43",
+      "badge": "Gratis sampai tamat · Bab 1-46",
       "cover": "covers/kapten.jpg",
       "free": true,
       "id": "kapten-terakhir-koridor-b",
-      "latest_chapter": 43,
+      "latest_chapter": 46,
       "platform": "Wattpad",
       "title": "Kapten Terakhir di Koridor B",
       "url": "https://www.wattpad.com/story/421394958-kapten-terakhir-di-koridor-b"
     },
     {
-      "badge": "Gratis sampai tamat · Bab 1-44",
+      "badge": "Gratis sampai tamat · Bab 1-47",
       "cover": "covers/rivalmu.jpg",
       "free": true,
       "id": "jangan-jatuh-cinta-pada-rivalmu",
-      "latest_chapter": 44,
+      "latest_chapter": 47,
       "platform": "Wattpad",
       "title": "Jangan Jatuh Cinta pada Rivalmu",
       "url": "https://www.wattpad.com/story/421306873-jangan-jatuh-cinta-pada-rivalmu"
@@ -114,5 +114,5 @@
       "url": "https://karyakarsa.com/zaxxysky"
     }
   ],
-  "updated_at": "2026-12-25T19:49:04.472060+07:00"
+  "updated_at": "2026-12-26T13:16:30.635047+07:00"
 }

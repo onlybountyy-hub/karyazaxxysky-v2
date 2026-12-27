@@ -2,21 +2,21 @@
   "note": "Sumber tunggal daftar novel publik. Pipeline novel memperbarui file ini tiap rilis 13:00 WIB; GitHub Action terjadwal juga menyegarkan bab terbaru dari halaman publik.",
   "novels": [
     {
-      "badge": "Gratis sampai tamat · Bab 1-46",
+      "badge": "Gratis sampai tamat · Bab 1-49",
       "cover": "covers/kapten.jpg",
       "free": true,
       "id": "kapten-terakhir-koridor-b",
-      "latest_chapter": 46,
+      "latest_chapter": 49,
       "platform": "Wattpad",
       "title": "Kapten Terakhir di Koridor B",
       "url": "https://www.wattpad.com/story/421394958-kapten-terakhir-di-koridor-b"
     },
     {
-      "badge": "Gratis sampai tamat · Bab 1-47",
+      "badge": "Gratis sampai tamat · Bab 1-50",
       "cover": "covers/rivalmu.jpg",
       "free": true,
       "id": "jangan-jatuh-cinta-pada-rivalmu",
-      "latest_chapter": 47,
+      "latest_chapter": 50,
       "platform": "Wattpad",
       "title": "Jangan Jatuh Cinta pada Rivalmu",
       "url": "https://www.wattpad.com/story/421306873-jangan-jatuh-cinta-pada-rivalmu"
@@ -73,11 +73,11 @@
       "url": "https://www.fizzo.org/page/share/?bid=7718669753958534197"
     },
     {
-      "badge": "Gratis sampai tamat · Bab 1-33",
+      "badge": "Gratis sampai tamat · Bab 1-34",
       "cover": "covers/jangan-dekat-dekat-bryan.jpg",
       "free": true,
       "id": "jangan-dekat-dekat-bryan",
-      "latest_chapter": 33,
+      "latest_chapter": 34,
       "platform": "Wattpad",
       "title": "Jangan Dekat-Dekat, Bryan!",
       "url": "https://www.wattpad.com/story/421491441-jangan-dekat-dekat-bryan"
@@ -114,5 +114,5 @@
       "url": "https://karyakarsa.com/zaxxysky"
     }
   ],
-  "updated_at": "2026-12-26T19:06:31.622042+07:00"
+  "updated_at": "2026-12-27T13:28:07.555109+07:00"
 }

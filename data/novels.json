@@ -2,11 +2,11 @@
   "note": "Sumber tunggal daftar novel publik. Pipeline novel memperbarui file ini tiap rilis 13:00 WIB; GitHub Action terjadwal juga menyegarkan bab terbaru dari halaman publik.",
   "novels": [
     {
-      "badge": "Gratis sampai tamat · Bab 1-54",
+      "badge": "Gratis sampai tamat · Bab 1-55",
       "cover": "covers/kapten.jpg",
       "free": true,
       "id": "kapten-terakhir-koridor-b",
-      "latest_chapter": 54,
+      "latest_chapter": 55,
       "platform": "Wattpad",
       "title": "Kapten Terakhir di Koridor B",
       "url": "https://www.wattpad.com/story/421394958-kapten-terakhir-di-koridor-b"
@@ -73,11 +73,11 @@
       "url": "https://www.fizzo.org/page/share/?bid=7718669753958534197"
     },
     {
-      "badge": "Gratis sampai tamat · Bab 1-39",
+      "badge": "Gratis sampai tamat · Bab 1-42",
       "cover": "covers/jangan-dekat-dekat-bryan.jpg",
       "free": true,
       "id": "jangan-dekat-dekat-bryan",
-      "latest_chapter": 39,
+      "latest_chapter": 42,
       "platform": "Wattpad",
       "title": "Jangan Dekat-Dekat, Bryan!",
       "url": "https://www.wattpad.com/story/421491441-jangan-dekat-dekat-bryan"
@@ -114,5 +114,5 @@
       "url": "https://karyakarsa.com/zaxxysky"
     }
   ],
-  "updated_at": "2026-12-29T13:08:56.388680+07:00"
+  "updated_at": "2026-12-29T21:12:28.659618+07:00"
 }

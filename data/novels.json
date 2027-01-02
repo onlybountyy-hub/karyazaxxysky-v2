@@ -2,11 +2,11 @@
   "note": "Sumber tunggal daftar novel publik. Pipeline novel memperbarui file ini tiap rilis 13:00 WIB; GitHub Action terjadwal juga menyegarkan bab terbaru dari halaman publik.",
   "novels": [
     {
-      "badge": "Gratis sampai tamat · Bab 1-3",
+      "badge": "Gratis sampai tamat · Bab 1-6",
       "cover": "covers/jangan-simpan-rahasiaku-zacky.jpg",
       "free": true,
       "id": "jangan-simpan-rahasiaku-zacky",
-      "latest_chapter": 3,
+      "latest_chapter": 6,
       "platform": "Wattpad",
       "title": "Jangan Simpan Rahasiaku, Zacky!",
       "url": "https://www.wattpad.com/story/422161557-jangan-simpan-rahasiaku-zacky"
